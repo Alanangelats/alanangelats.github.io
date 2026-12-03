@@ -921,6 +921,14 @@ html[data-theme=dark] .cif.dk{background:#2A2825}
 .roles li:last-child h3::after,.roles.col li:nth-child(4) h3::after{bottom:auto;height:calc(var(--py) + .5em)}
 .roles.col li:nth-child(4):first-child h3::after{height:0}
 }
+/* 04 Trayectoria: línea de tiempo a la izquierda en móvil (apoyo visual) */
+@media(max-width:900px){
+.roles li{--py:clamp(20px,2.4vw,36px);--nx:9px;--ny:calc(var(--py) + 15px);padding-left:40px}
+.roles li::before{content:"";position:absolute;z-index:1;left:var(--nx);top:0;bottom:0;width:1px;transform:translateX(-.5px);background:repeating-linear-gradient(180deg,currentColor 0 1px,transparent 1px 5px)}
+.roles li::after{content:"";position:absolute;z-index:1;left:var(--nx);top:var(--ny);width:13px;height:13px;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;border:1.5px solid var(--ink);background:var(--bg)}
+.roles li:first-child::after{background:#B6FF3B}
+.roles li:first-child::before{top:var(--ny)}
+.roles li:last-child::before,.roles.col li:nth-child(4)::before{bottom:auto;height:var(--ny)}
 }
 </style>
 
