@@ -806,7 +806,7 @@ h2.sr{font-size:0;line-height:0}
 /* Marquesina de skills fija abajo del todo; los botones flotantes suben 36 px (--mqb) */
 :root{--mq:0px;--mqb:36px}
 body{padding-bottom:var(--mqb)}
-.mq{position:fixed;bottom:0;left:0;right:0;height:calc(var(--mqb) + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);z-index:90;overflow:hidden;background:#EAFDB7;color:#191816;display:flex;align-items:center}
+.mq{position:fixed;bottom:0;left:0;right:0;height:calc(var(--mqb) + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);z-index:90;overflow:hidden;background:#B6FF3B;color:#191816;display:flex;align-items:center}
 .mq-t{display:flex;width:max-content;animation:mq 60s linear infinite}
 .mq-s{display:flex;flex:none}
 .mq-s span{flex:none;display:flex;align-items:center;gap:1.6em;padding-left:1.6em;font:400 .86rem/1 var(--body);letter-spacing:-.005em;white-space:nowrap}
@@ -823,7 +823,7 @@ body{padding-bottom:var(--mqb)}
 @media(max-width:900px){.wa{bottom:calc(env(safe-area-inset-bottom,0px) + 18px + var(--mqb))}}
 .sign{transform:rotate(-3deg);transform-origin:0 70%;padding:.3em .2em .4em;margin:calc(-40px - .3em) -.2em calc(-10px - .4em);font-family:"Qwitcher Grypen",cursive;font-style:normal;font-weight:400;font-size:clamp(2.55rem,4.8vw,4.35rem);line-height:.9;letter-spacing:-.05em}
 @media(max-width:900px){.sign{margin:calc(-6px - .3em) -.2em calc(-8px - .4em)}}
-.hl{background:linear-gradient(#EAFDB7,#EAFDB7) 0 62%/100% .92em no-repeat;color:#191816;padding:0 .14em;margin:0 -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl{background:linear-gradient(#B6FF3B,#B6FF3B) 0 62%/100% .92em no-repeat;color:#191816;padding:0 .14em;margin:0 -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 @media(max-width:900px){html body .ih h1,html body .ih h1 span,html body .ih h1 em{font-size:calc(var(--t-statement)*1.32);letter-spacing:0}html body .intro p.lead{font-size:calc(var(--t-lead)*1.2)!important;letter-spacing:0}}
 
 /* La firma se escribe de izquierda a derecha al cargar */
@@ -874,7 +874,7 @@ body{padding-bottom:var(--mqb)}
 .cif{border-radius:var(--r-card);padding:clamp(18px,2.2vw,36px);display:flex;flex-direction:column;position:relative;overflow:hidden;min-width:0}
 .cif.dk{background:var(--ink);color:var(--paper)}
 html[data-theme=dark] .cif.dk{background:#2A2825}
-.cif.gr{background:#EAFDB7;color:#191816}
+.cif.gr{background:#B6FF3B;color:#191816}
 .cif.a{grid-column:1;grid-row:1}.cif.p1{grid-column:2;grid-row:1}.cif.b{grid-column:3/5;grid-row:1}
 .cif.c{grid-column:1;grid-row:2}.cif.d{grid-column:2/4;grid-row:2}.cif.p2{grid-column:4;grid-row:2}
 .cif-l{font:600 clamp(.95rem,1.25vw,1.2rem)/1.1 var(--display);letter-spacing:-.02em}
@@ -896,11 +896,11 @@ html[data-theme=dark] .cif.dk{background:#2A2825}
 }
 .cif.has{padding:0}
 .cif.has img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.arrows li.mk{background:linear-gradient(#EAFDB7,#EAFDB7) 0 0/0 100% no-repeat;transition:background-size .9s cubic-bezier(.5,0,.2,1),color .9s cubic-bezier(.5,0,.2,1);justify-self:start;align-items:center;padding:.3em .6em .3em .5em;margin-left:-.5em;line-height:1.2}
+.arrows li.mk{background:linear-gradient(#B6FF3B,#B6FF3B) 0 0/0 100% no-repeat;transition:background-size .9s cubic-bezier(.5,0,.2,1),color .9s cubic-bezier(.5,0,.2,1);justify-self:start;align-items:center;padding:.3em .6em .3em .5em;margin-left:-.5em;line-height:1.2}
 .arrows li.mk::before{margin-top:0}
 .arrows li.mk.on{background-size:100% 100%;color:#191816}
 @media (prefers-reduced-motion:reduce){.arrows li.mk{transition:none;background-size:100% 100%;color:#191816}}
-.mk2{background:linear-gradient(#EAFDB7,#EAFDB7) 0 58%/0 1em no-repeat;padding:0 .14em;margin:0 -.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-size .9s cubic-bezier(.5,0,.2,1),color .9s cubic-bezier(.5,0,.2,1)}
+.mk2{background:linear-gradient(#B6FF3B,#B6FF3B) 0 58%/0 1em no-repeat;padding:0 .14em;margin:0 -.14em;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-size .9s cubic-bezier(.5,0,.2,1),color .9s cubic-bezier(.5,0,.2,1)}
 .mk2.on{background-size:100% 1em;color:#191816}
 @media (prefers-reduced-motion:reduce){.mk2{transition:none;background-size:100% 1em;color:#191816}}
 /* cabecera flotante compacta y alineada a la derecha en vista web */
