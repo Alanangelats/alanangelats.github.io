@@ -911,15 +911,16 @@ html[data-theme=dark] .cif.dk{background:#2A2825}
 @media(max-width:900px){.dsh{display:none}}
 /* 04 Trayectoria: línea de tiempo vertical (web) */
 @media(min-width:901px){
-.roles li{--rg:clamp(12px,3vw,48px);--py:clamp(20px,2.4vw,36px)}
-.roles .dt{text-align:right}
-.roles h3{position:relative}
-.roles h3::before{content:"";position:absolute;z-index:1;left:calc(var(--rg)/-2);top:.5em;width:15px;height:15px;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;border:1.5px solid var(--ink);background:var(--bg);box-shadow:inset 0 0 0 3.5px var(--bg),inset 0 0 0 20px var(--ink)}
-.roles li:first-child h3::before{background:#B6FF3B;box-shadow:inset 0 0 0 3.5px #B6FF3B,inset 0 0 0 20px var(--ink)}
-.roles h3::after{content:"";position:absolute;left:calc(var(--rg)/-2);top:calc(var(--py)*-1);bottom:calc(var(--py)*-1);border-left:1px dotted var(--ink);opacity:.55}
+.roles li{--rg:clamp(12px,3vw,48px);--py:clamp(20px,2.4vw,36px);--tg:26px}
+.roles .dt{text-align:right;padding-right:var(--tg)}
+.roles h3{position:relative;padding-left:var(--tg)}
+.roles h3::before{content:"";position:absolute;z-index:1;left:calc(var(--rg)/-2 + var(--tg)*0);top:.5em;width:15px;height:15px;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;border:1.5px solid var(--ink);background:var(--bg)}
+.roles li:first-child h3::before{background:#B6FF3B}
+.roles h3::after{content:"";position:absolute;left:calc(var(--rg)/-2);top:calc(var(--py)*-1);bottom:calc(var(--py)*-1);width:1px;transform:translateX(-.5px);background:repeating-linear-gradient(180deg,currentColor 0 1px,transparent 1px 5px)}
 .roles li:first-child h3::after{top:.5em}
 .roles li:last-child h3::after,.roles.col li:nth-child(4) h3::after{bottom:auto;height:calc(var(--py) + .5em)}
 .roles.col li:nth-child(4):first-child h3::after{height:0}
+}
 }
 </style>
 
